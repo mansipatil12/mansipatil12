@@ -7,8 +7,8 @@
 
 ### 📊 GitHub Contributions
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mansipatil12&show_icons=true&hide_border=true&theme=transparent)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=transparent)
+![GitHub Streak](https://streak-stats.demolab.com?user=mansipatil12&hide_border=true&theme=transparent)
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&hide_border=true&theme=github-compact)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mansipatil12&hide_border=true&theme=github-compact)
