@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mansi Patil! 👋</h1>
 
 <p align="center">
-  💻 Building scalable AI & Backend systems | Exploring Infrastructure and Platform Engineering.
+  Building scalable AI & Backend systems | Exploring Infrastructure and Platform Engineering.
 </p>
 
 <p align="center">
